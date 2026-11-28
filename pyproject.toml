@@ -1,0 +1,9 @@
+[project]
+name = "createur-visuel"
+version = "0.1.0"
+description = "Agent Créateur Visuel : génère des images à la demande avec l'outil image_generation de Mistral."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents>=1.1.2,<1.2",
+]
